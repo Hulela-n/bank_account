@@ -1,6 +1,6 @@
-#This is a simple banking web interface 
+# This is a simple banking web interface 
 
-##Tech-Stack 
+## Tech-Stack 
 - HTML
 - CSS
 - JAVASCRIPT
@@ -11,3 +11,4 @@
 ### The goal 
 - learn about web forms and how to connnect to db
 - perhaps add an email feature as well 
+- This is meant to be a playground for other ideas
