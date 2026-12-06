@@ -11,4 +11,4 @@
 ### The goal 
 - learn about web forms and how to connnect to db
 - perhaps add an email feature as well 
-- This is meant to be a playground for other ideas
+- others will be added on along the way but this is meant to be a playground for ideas and implementation
