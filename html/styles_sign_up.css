@@ -30,13 +30,14 @@ span.title {
 
 form {
     background-color: gray;
-    margin-left: 40%;
-    padding-left: 5%;
-    margin-right: 40%;
-    margin-top: 5%;
+    margin-left: 38%;
+    padding-left: 6%;
+    margin-right: 38%;
+    padding-right: 2%;
+    margin-top: 2%;
     padding-top: 2%;
     margin-bottom: 0% ;
-    padding-bottom: 1% ;
+    padding-bottom: 3% ;
     font-weight: bold;
     display: grid;
 }
@@ -53,4 +54,37 @@ input.submit {
     padding-top: 2%;
     padding-bottom: 2% ;
 
+}
+
+p.welcome {
+    color: black;
+    animation: slide 1s ease-in;
+}
+
+@keyframes slide {
+    from {
+        opacity: 0;
+        transform: translateY(-180deg);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(180deg);
+    }
+
+}
+
+div.welcome {
+    margin-right: 40%;
+    margin-left: 46.5%;
+    
+}
+
+p.link {
+    color: blue;
+    font-weight: bold;
+    margin-left: 47%;
+}
+
+p.welcome {
+    font-size: xx-large;
 }

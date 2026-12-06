@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>Title</title>
+        <title>LOGIN</title>
         <meta charset="UTF-8">
-        <link rel="stylesheet" href="../css/styles_index.css">
+        <link rel="stylesheet" href="styles_index.css">
     </head>
         <body>
             <main>
                 <h1> <span class="title">Hulela</span> Enterprise Banking</h1>
-                <form action="../php/login.php" method="post">
+                <form action="login.php" method="post">
                     <label>
-                        <input type="text" required>
+                        <input type="text" id="name" name="name" required>
                         NAME
                     </label>
                     <label>
@@ -22,7 +22,8 @@
                         PIN
                     </label>
                     <input type="submit" class="submit">
-                <form>
+                </form>
+                <a href="sign_up.html"><p class="link">JOIN FUNCTIONAL BANKING TODAY</p></a>
             </main>
         </body>
 </html>
